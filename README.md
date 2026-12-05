@@ -952,3 +952,15 @@ Universidad Ana G. Méndez — Gurabo Campus
 Electrical Engineering Department
 
 2026
+## Final Project Documentation
+
+- [IEEE Final Report](Documentation/Final_Report.pdf)
+- [PowerPoint Presentation](Documentation/Final_Presentation.pptx)
+
+## Project Resources
+
+- [Master ESP32 Source Code](Source_Code/Master/Master.ino)
+- [Slave ESP32 Source Code](Source_Code/Slave/Slave.ino)
+- [System Flowcharts](Flowcharts/)
+- [Hardware Documentation](Hardware/)
+- [Prototype and Experimental Results](Prototype/)
